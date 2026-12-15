@@ -1,0 +1,16 @@
+import Schneider122
+
+#print axioms Schneider122.spectral_intertwining_eigenvalue
+#print axioms Schneider122.funk_hecke_ratio_preservation
+#print axioms Schneider122.flat_cap_jump_identity
+#print axioms Schneider122.flat_cap_limit_zero_at_two
+#print axioms Schneider122.flat_cap_limit_neg_for_ge_three
+#print axioms Schneider122.bochner_factor_vanishes_0
+#print axioms Schneider122.bochner_factor_vanishes_1
+#print axioms Schneider122.bochner_factor_pos_ge_2
+#print axioms Schneider122.sobolev_exponents_all_n_ge_3
+#print axioms Schneider122.n4_flat_cap_third_deriv_num_pos
+#print axioms Schneider122.n6_threshold_bracket
+#print axioms Schneider122.n6_q6_neg_on_upper_half
+#print axioms Schneider122.cube_3d_mass_uniqueness
+#print axioms Schneider122.cube_3d_ratio_contradiction

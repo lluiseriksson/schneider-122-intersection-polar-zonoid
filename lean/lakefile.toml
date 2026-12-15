@@ -1,0 +1,7 @@
+name = "Schneider122"
+version = "0.1.0"
+defaultTargets = ["Schneider122"]
+
+[[lean_lib]]
+name = "Schneider122"
+moreLeanArgs = ["-DwarningAsError=true"]

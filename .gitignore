@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+lean/.lake/
+lean/axioms.out
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
