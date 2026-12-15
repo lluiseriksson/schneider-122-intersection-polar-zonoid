@@ -48,7 +48,7 @@
 \maketitle
 
 \begin{abstract}
-We resolve Rolf Schneider's Problem 1.22 from the AIM problem list \emph{Fourier Analytic Methods in Convex Geometry} in every dimension $n \ge 3$. Let $\Ks$ denote the complete metric space of origin-symmetric convex bodies in $\R^n$ endowed with the Hausdorff metric $d_H$, let $I : \Ks \to \Ks$ be the intersection body operator, and let $\Zo \subset \Ks$ be the closed class of polars of origin-symmetric zonoids. In contrast to the classical planar identity $\mathcal{Z}^\circ_2 = \mathcal{K}_s^2$, we prove that for every $n \ge 3$ the open complement $\Un := \{K \in \Ks : IK \notin \Zo\}$ is dense in $(\Ks, d_H)$, and hence comeager in the Baire category sense. To prove density, we use the classical gnomonic intertwining identities relating the spherical Radon and cosine transforms to the Euclidean Radon transform on $\R^{n-1}$ to construct an explicit bounded even dual witness $\psi_\sigma$ satisfying $\Cos\psi_\sigma \ge 0$ everywhere on $S^{n-1}$. By the Jordan and von Neumann parallelogram characterization, any $C^\infty_+$ non-ellipsoid $K_0 \in \Ks$ admits an equator on which $\rho_{IK_0}^{-2}$ is non-quadratic. After aligning the pole normal via an equator-preserving shear in $\SL(n)$, intersecting $K_0$ with a suitably shaped truncated convex cone of slope $\alpha$ and flat-cap scale $\tau = \alpha^{1+1/n}$ activates the nonlocal Bochner and Hecke kernel of $\rho_{IK_0}^{-2}$ and drives the dual pairing below $-c\alpha^{-1/n} \to -\infty$, while elementary one-dimensional $H^{n/2}$ Fourier-algebra bounds force all linear inclination errors and nonlinear remainders to vanish. We also establish explicit obstructions for flat-cap ellipsoids in all dimensions $n \ge 3$ (with exact universal flat-cap ratio $-(n-2)$, all truncation depths $\delta \in (0,1)$ in $n = 4$, and explicit threshold $h_* = \sqrt{(5-2\sqrt{5})/3}$ in $n = 6$), together with a short geometric proof that $I(B_\infty^3) \notin \mathcal{Z}^\circ_3$.
+We resolve Rolf Schneider's Problem 1.22 from the AIM problem list \emph{Fourier Analytic Methods in Convex Geometry} in every dimension $n \ge 3$. Let $\Ks$ denote the locally compact Baire space of origin-symmetric convex bodies in $\R^n$ endowed with the Hausdorff metric $d_H$, let $I : \Ks \to \Ks$ be the intersection body operator, and let $\Zo \subset \Ks$ be the closed class of polars of origin-symmetric zonoids. In contrast to the classical planar identity $\mathcal{Z}^\circ_2 = \mathcal{K}_s^2$, we prove that for every $n \ge 3$ the open complement $\Un := \{K \in \Ks : IK \notin \Zo\}$ is dense in $(\Ks, d_H)$, and hence comeager in the Baire category sense. To prove density, we use the classical gnomonic intertwining identities relating the spherical Radon and cosine transforms to the Euclidean Radon transform on $\R^{n-1}$ to construct an explicit bounded even dual witness $\psi_\sigma$ satisfying $\Cos\psi_\sigma \ge 0$ everywhere on $S^{n-1}$. By the Jordan-von Neumann parallelogram characterization, any $C^\infty_+$ non-ellipsoid $K_0 \in \Ks$ admits an equator on which $\rho_{IK_0}^{-2}$ is non-quadratic. After aligning the pole normal via an equator-preserving shear in $\SL(n)$, intersecting $K_0$ with a suitably shaped truncated convex cone of slope $\alpha$ and flat-cap scale $\tau = \alpha^{1+1/n}$ activates the nonlocal Hecke-Bochner kernel of $\rho_{IK_0}^{-2}$ and drives the dual pairing below $-c\alpha^{-1/n} \to -\infty$, while elementary one-dimensional $H^{n/2}$ Fourier-algebra bounds force all linear inclination errors and nonlinear remainders to vanish. We also establish explicit obstructions for flat-cap ellipsoids in all dimensions $n \ge 3$ (with exact universal flat-cap ratio $-(n-2)$, all truncation depths $\delta \in (0,1)$ in $n = 4$, and explicit threshold $h_* = \sqrt{(5-2\sqrt{5})/3}$ in $n = 6$), together with a short geometric proof that $I(B_\infty^3) \notin \mathcal{Z}^\circ_3$.
 \end{abstract}
 
 \section{Introduction and main results}\label{sec:intro}
@@ -71,9 +71,9 @@ In dimensions $n \ge 3$, it is a classical result of Schneider (see~\cite{Schnei
 \noindent\textbf{Problem 1.22 (R.\ Schneider~\cite{AIM2006}).} \emph{Show that for most origin-symmetric convex $K$, the intersection body of $K$ is not the polar of a zonoid. (``Most'' means in the Baire category sense.)}
 \medskip
 
-Prior explicit examples of convex bodies whose intersection bodies fail to be polar zonoids were constructed by Alfonseca~\cite{Alfonseca2013}, who proved a flat-top sufficient condition for bodies of revolution in dimensions $n = 4$ and $n = 6$. To our knowledge, the Baire-category genericity question of Problem 1.22 remained open in every dimension $n \ge 3$, and no general perturbation mechanism was known in odd dimensions or around arbitrary non-rotational convex bodies.
+Prior explicit examples of convex bodies whose intersection bodies fail to be polar zonoids were constructed by Alfonseca~\cite{Alfonseca2013}, who proved a flat-top sufficient condition for bodies of revolution in dimensions $n = 4$ and $n = 6$ (parts~\textup{(ii)} and~\textup{(iii)} of Theorem~\ref{thm:explicit} below give sharp explicit polynomial versions of that phenomenon for truncated Euclidean balls $B_{2,\delta}^4$ and $B_{2,\delta}^6$). To our knowledge, the Baire-category genericity question of Problem 1.22 remained open in every dimension $n \ge 3$, and no general perturbation mechanism was known in odd dimensions or around arbitrary non-rotational convex bodies.
 
-Because $I$ is continuous and $\Zo$ is closed in $(\Ks, d_H)$, the preimage $I^{-1}(\Zo)$ is closed and its complement $\Un := \{K \in \Ks : IK \notin \Zo\}$ is automatically open; thus $\Un$ is comeager (residual) in $(\Ks, d_H)$ if and only if it is dense (equivalently, open and dense). Our main theorem resolves Problem 1.22 in every dimension $n \ge 3$.
+Note that $(\Ks, d_H)$ is locally compact by the Blaschke selection theorem (hence a Baire space, though not complete because bodies can degenerate to lower-dimensional compact convex sets). Because $I$ is continuous and $\Zo$ is closed in $(\Ks, d_H)$, the preimage $I^{-1}(\Zo)$ is closed and its complement $\Un := \{K \in \Ks : IK \notin \Zo\}$ is open; thus $\Un$ is comeager (residual) in $(\Ks, d_H)$ if and only if it is dense. Our main theorem resolves Problem 1.22 in every dimension $n \ge 3$.
 
 \begin{theorem}[Resolution of Schneider's Problem 1.22]\label{thm:main}
 Let $\Ks$ be endowed with the Hausdorff metric $d_H$, and define $\Un := \{K \in \Ks : IK \notin \Zo\}$.
@@ -106,12 +106,12 @@ which is strictly negative for all $h \in (h_*, 1)$ with $h_* := \sqrt{(5 - 2\sq
 \end{enumerate}
 \end{theorem}
 
-\begin{theorem}[Nonlocal Bochner and Hecke blow-up for arbitrary non-ellipsoids]\label{thm:non-ellipsoid}
-Let $n \ge 3$ and let $K_0 \in \Ks$ be a $C^\infty_+$ convex body that is not an ellipsoid. Then there exist an orthogonal rotation $U \in O(n)$, a shear $S \in \SL(n)$, a scale $\rho_0 > 0$, a $C^\infty$ strictly convex norm $H$ on $\R^{n-1}$, and constants $c > 0$, $\alpha_0 > 0$, $\gamma > 0$, $C > 0$ depending only on $K_0$ (and the fixed choices of the bump $\chi_1$ and anisotropy parameter $\varepsilon$) such that for every $\alpha \in (0, \alpha_0)$, setting $\tau := \alpha^{1 + 1/n}$, $\sigma := \gamma \tau$, $K'_0 := \rho_0^{-1} S U(K_0)$,
+\begin{theorem}[Nonlocal Hecke-Bochner blow-up for arbitrary non-ellipsoids]\label{thm:non-ellipsoid}
+Let $n \ge 3$ and let $K_0 \in \Ks$ be a $C^\infty_+$ convex body that is not an ellipsoid. Then there exist a pole $v_0 \in S^{n-1}$, an orthogonal rotation $U_0 \in O(n)$ with $U_0 v_0 = e_n$, a shear $S \in \SL(n)$, a scale $\rho_0 > 0$, a norm $N_D$ on $\R^{n-1}$ that is $C^\infty$ on $\R^{n-1} \setminus \{0\}$ with strictly convex unit ball, and constants $c > 0$, $\alpha_0 > 0$, $\gamma > 0$, $C > 0$ depending only on $K_0$ (together with the chosen equator $v_0^\perp$ and fixed choices of the bump $\chi_1$ and anisotropy parameter $\varepsilon$, with $\gamma$ depending on $(a, \varepsilon)$) such that for every $\alpha \in (0, \alpha_0)$, setting $\tau := \alpha^{1 + 1/n}$, $\sigma := \gamma \tau$, $K'_0 := \rho_0^{-1} S U_0(K_0)$,
 \[
-\widetilde{K}'_{\alpha,\tau} := K'_0 \cap \bigl\{(x', x_n) \in \R^{n-1} \times \R : |x_n| \le 1 - \alpha \max(\tau, H(x'))\bigr\},
+\widetilde{K}'_{\alpha,\tau} := K'_0 \cap \bigl\{(x', x_n) \in \R^{n-1} \times \R : |x_n| \le 1 - \alpha \max(\tau, N_D(x'))\bigr\},
 \qquad
-\widetilde{K}_{\alpha} := U^{-1} S^{-1}\bigl(\rho_0\, \widetilde{K}'_{\alpha,\tau}\bigr),
+\widetilde{K}_{\alpha} := U_0^{-1} S^{-1}\bigl(\rho_0\, \widetilde{K}'_{\alpha,\tau}\bigr),
 \]
 one has $\widetilde{K}_\alpha \in \Ks$, $d_H(\widetilde{K}_\alpha, K_0) \le C \alpha^2$, and
 \begin{equation}\label{eq:blowup-bound}
@@ -138,6 +138,20 @@ Throughout the paper, $\omega_k := \vol_k(B_2^k) = \pi^{k/2}/\Gamma(k/2 + 1)$ de
 \end{proposition}
 
 \begin{proof}
+We prove~(ii) first so that closedness of $\mathcal{Z}^\circ_2$ is available for~(i).
+
+(ii) If $K_m \to K$ in $(\Ks, d_H)$, then because $0 \in \operatorname{int}(K)$ there exist $0 < r_1 < r_2 < \infty$ with $r_1 B_2^n \subset K_m \subset r_2 B_2^n$ for all large $m$, and $\rho_{K_m} \to \rho_K$ uniformly on $S^{n-1}$. By~\eqref{eq:IK-def}, $\rho_{IK_m} = \frac{1}{n-1}R(\rho_{K_m}^{n-1}) \to \rho_{IK}$ uniformly on $S^{n-1}$ with uniform positive lower bound, so $IK_m \to IK$ in $d_H$.
+
+To show $\Zo$ is closed, let $M_m \in \Zo$ satisfy $M_m \to M \in \Ks$ in $d_H$, with $\|u\|_{M_m} = (\Cos\mu_m)(u)$ for finite nonnegative even Borel measures $\mu_m$ on $S^{n-1}$. Integrating over $S^{n-1}$ and using Fubini's theorem gives
+\[
+\int_{S^{n-1}} \|u\|_{M_m}\,du = \int_{S^{n-1}}\!\left(\int_{S^{n-1}} |\langle u, v\rangle|\,du\right) d\mu_m(v) = \gamma_n\,\mu_m(S^{n-1}),
+\]
+where $\gamma_n := \int_{S^{n-1}} |u_1|\,du = 2\omega_{n-1} > 0$. Since $M_m \to M \in \Ks$, the norms $\|u\|_{M_m}$ are uniformly bounded on $S^{n-1}$, so the total masses $\mu_m(S^{n-1})$ are uniformly bounded. By the Banach-Alaoglu theorem (equivalently Prokhorov's compactness theorem on $S^{n-1}$), a subsequence $\mu_{m_j}$ converges weakly to a finite nonnegative even Borel measure $\mu$ on $S^{n-1}$. Since $v \mapsto |\langle u, v\rangle|$ is continuous on $S^{n-1}$ for each fixed $u \in S^{n-1}$,
+\[
+\|u\|_M = \lim_{j\to\infty} \|u\|_{M_{m_j}} = \lim_{j\to\infty} \int_{S^{n-1}} |\langle u, v\rangle|\,d\mu_{m_j}(v) = (\Cos\mu)(u),
+\]
+so $M \in \Zo$. Because $I$ is continuous and $\Zo$ is closed, $I^{-1}(\Zo)$ is closed and $\Un = \Ks \setminus I^{-1}(\Zo)$ is open.
+
 (i) Let $M \in \mathcal{K}_s^2$, so the polar body $M^\circ \in \mathcal{K}_s^2$ has support function $h_{M^\circ}(\cos\theta, \sin\theta) = \|(\cos\theta, \sin\theta)\|_M$. Approximating $M^\circ$ in $d_H$ by origin-symmetric $C^\infty_+$ convex bodies $L_m \in \mathcal{K}_s^2$ gives $h_{L_m}''(\theta) + h_{L_m}(\theta) > 0$ on $S^1$. For any smooth $\pi$-periodic function $f$ on $\R$, splitting $\int_0^{2\pi} |\cos(\theta - \varphi)|\,f(\varphi)\,d\varphi$ at the zeros $\varphi = \theta \pm \pi/2$ and integrating by parts twice gives
 \[
 \int_0^{2\pi} |\cos(\theta - \varphi)|\,\bigl(f''(\varphi) + f(\varphi)\bigr)\,d\varphi = 4 f(\theta + \pi/2).
@@ -147,18 +161,6 @@ Setting $f(\varphi) := h_{L_m}(\varphi - \pi/2)$ yields
 h_{L_m}(\theta) = \frac{1}{4}\int_0^{2\pi} |\cos(\theta - \varphi)|\,\bigl(h_{L_m}''(\varphi - \pi/2) + h_{L_m}(\varphi - \pi/2)\bigr)\,d\varphi,
 \]
 so $L_m$ is a zonoid with nonnegative density $\mu_m(\varphi) := \frac{1}{4}(h_{L_m}''(\varphi - \pi/2) + h_{L_m}(\varphi - \pi/2)) > 0$. By the closedness of $\mathcal{Z}^\circ_2$ proved in~(ii), $M = \lim_{m\to\infty} L_m^\circ \in \mathcal{Z}^\circ_2$.
-
-(ii) If $K_m \to K$ in $(\Ks, d_H)$, then because $0 \in \operatorname{int}(K)$ there exist $0 < r_1 < r_2 < \infty$ with $r_1 B_2^n \subset K_m \subset r_2 B_2^n$ for all large $m$, and $\rho_{K_m} \to \rho_K$ uniformly on $S^{n-1}$. By~\eqref{eq:IK-def}, $\rho_{IK_m} = \frac{1}{n-1}R(\rho_{K_m}^{n-1}) \to \rho_{IK}$ uniformly on $S^{n-1}$ with uniform positive lower bound, so $IK_m \to IK$ in $d_H$.
-
-To show $\Zo$ is closed, let $M_m \in \Zo$ satisfy $M_m \to M \in \Ks$ in $d_H$, with $\|u\|_{M_m} = (\Cos\mu_m)(u)$ for finite nonnegative even Borel measures $\mu_m$ on $S^{n-1}$. Integrating over $S^{n-1}$ and using Fubini's theorem gives
-\[
-\int_{S^{n-1}} \|u\|_{M_m}\,du = \int_{S^{n-1}}\!\left(\int_{S^{n-1}} |\langle u, v\rangle|\,du\right) d\mu_m(v) = c_n\,\mu_m(S^{n-1}),
-\]
-where $c_n := \int_{S^{n-1}} |u_1|\,du = 2\omega_{n-1} > 0$. Since $M_m \to M \in \Ks$, the norms $\|u\|_{M_m}$ are uniformly bounded on $S^{n-1}$, so the total masses $\mu_m(S^{n-1})$ are uniformly bounded. By the Banach and Alaoglu theorem (equivalently Prokhorov's compactness theorem on $S^{n-1}$), a subsequence $\mu_{m_j}$ converges weakly to a finite nonnegative even Borel measure $\mu$ on $S^{n-1}$. Since $v \mapsto |\langle u, v\rangle|$ is continuous on $S^{n-1}$ for each fixed $u \in S^{n-1}$,
-\[
-\|u\|_M = \lim_{j\to\infty} \|u\|_{M_{m_j}} = \lim_{j\to\infty} \int_{S^{n-1}} |\langle u, v\rangle|\,d\mu_{m_j}(v) = (\Cos\mu)(u),
-\]
-so $M \in \Zo$. Because $I$ is continuous and $\Zo$ is closed, $I^{-1}(\Zo)$ is closed and $\Un = \Ks \setminus I^{-1}(\Zo)$ is open.
 \end{proof}
 
 We recall the linear equivariance of $I$ and invariance of $\Zo$: for any $A \in \GL(n)$ and $K \in \Ks$, a change of variables in~\eqref{eq:IK-def} gives $I(AK) = |\det A|\, A^{-T} IK$ (where $A^{-T} := (A^{-1})^T$), that is,
@@ -236,7 +238,7 @@ and under $v = v(y)$, the spherical measure on $S_+^{n-1}$ is $dv = (1 + |y|^2)^
 \begin{proof}
 (i) Writing $s = \tan\beta$ with $\beta \in (-\pi/2, \pi/2)$ gives $u(\omega, s) = (\cos\beta\,\omega, -\sin\beta)$. The induced metric on $S^{n-1}$ is $d\beta^2 + \cos^2\beta\,d\omega^2$, so $du = (\cos\beta)^{n-2}\,d\beta\,d\omega = (1 + s^2)^{-(n-2)/2} (1 + s^2)^{-1}\,ds\,d\omega = (1 + s^2)^{-n/2}\,ds\,d\omega$. Similarly, central projection from the tangent hyperplane $\{x_n = 1\}$ onto $S_+^{n-1}$ contracts radial distances by $(1+|y|^2)^{-1}$ and $(d-1)$ tangential directions by $(1+|y|^2)^{-1/2}$, giving Jacobian $(1+|y|^2)^{-1-(d-1)/2} = (1+|y|^2)^{-n/2}$.
 
-(ii) Fix $u = u(\omega, s)$. The great subsphere $S^{n-1} \cap u^\perp$ is the union of two antipodal open hemispheres $\{w \in S^{n-1} \cap u^\perp : w_n > 0\}$ and $\{w_n < 0\}$ together with the measure-zero equator $\{w \in S^{n-1} \cap u^\perp : w_n = 0\}$. By evenness of $g$, $(Rg)(u)$ equals twice the integral over $\{w \in S^{n-1} \cap u^\perp : w_n > 0\}$, which is the central projection onto $S^{n-1} \cap u^\perp$ of the $(d-1)$-dimensional affine subspace $H_{\omega, s} := \{(y, 1) \in \R^n : \langle y, \omega\rangle = s\} \subset u^\perp$. The closest point of $H_{\omega, s}$ to the origin in $\R^n$ is $(s\omega, 1)$ at Euclidean distance $D := \sqrt{1 + s^2}$. Identifying $u^\perp \cong \R^{n-1}$ with an orthonormal frame in which $H_{\omega, s}$ lies at distance $D$ from $0$, the central projection $p \mapsto p/|p|$ from $H_{\omega, s}$ onto the unit $(d-1)$-sphere $S^{n-1} \cap u^\perp$ has Jacobian $D / |p|^d = \sqrt{1 + s^2}/(1 + |y|^2)^{(n-1)/2}$. Multiplying by $2$ gives~\eqref{eq:gnom-R}.
+(ii) Fix $u = u(\omega, s)$. The great subsphere $S^{n-1} \cap u^\perp$ is the union of two antipodal open hemispheres $\{w \in S^{n-1} \cap u^\perp : w_n > 0\}$ and $\{w_n < 0\}$ together with the measure-zero equator $\{w \in S^{n-1} \cap u^\perp : w_n = 0\}$. By evenness of $g$, $(Rg)(u)$ equals twice the integral over $\{w \in S^{n-1} \cap u^\perp : w_n > 0\}$, which is the central projection onto $S^{n-1} \cap u^\perp$ of the $(d-1)$-dimensional affine subspace $H_{\omega, s} := \{(y, 1) \in \R^n : \langle y, \omega\rangle = s\} \subset u^\perp$. The closest point of $H_{\omega, s}$ to the origin in $\R^n$ is $(s\omega, 1)$ at Euclidean distance $D := \sqrt{1 + s^2}$. Identifying $u^\perp \cong \R^{n-1}$ with an orthonormal frame in which $H_{\omega, s} = \{p \in \R^d : p_d = D\}$, the central projection $p \mapsto p/|p|$ from $H_{\omega, s}$ onto $S^{d-1}$ equals the rescaling $p \mapsto D^{-1}p$ followed by the map $y \mapsto v(y)$ of part~(i), so its Jacobian is $D^{-(d-1)}(1 + |p'|^2/D^2)^{-d/2} = D/|p|^d = \sqrt{1 + s^2}/(1 + |y|^2)^{(n-1)/2}$. Multiplying by $2$ gives~\eqref{eq:gnom-R}.
 
 (iii) Since $|\langle v(y), u(\omega, s)\rangle| = |\langle y, \omega\rangle - s|/\bigl(\sqrt{1+|y|^2}\sqrt{1+s^2}\bigr)$, substituting~\eqref{eq:gnom-du} into the definition $(\Cos\psi)(v(y)) = \int_{S^{n-1}} |\langle v(y), u\rangle|\,\psi(u)\,du$ immediately yields~\eqref{eq:gnom-C}.
 \end{proof}
@@ -275,9 +277,9 @@ satisfies $\mathcal{I}(M, \sigma) \ge 0$. Consequently, if $\mathcal{I}(IK, \sig
 \begin{proof}
 (i) Note first that $\Psi_1$ is even and real-valued because $\phi_1 \in \mathcal{S}_{\mathrm{even}}(\R)$ is real-valued, so $\psi_\sigma(u(-\omega, -s)) = \psi_\sigma(u(\omega, s))$, meaning $\psi_\sigma$ is even on $S^{n-1} \setminus \{\pm e_n\}$. When $n$ is even, $|\xi|^n = \xi^n$ is smooth; by the Fourier slice theorem $\frac{1}{2\pi}\int_{\R} e^{it\xi}\phi_1(\xi)\,d\xi = (\mathcal{R}\chi_1)(e_1, t)$ is supported in $[-1,1]$, so $\Psi_1(t) = -\frac{(-1)^{n/2}}{4(2\pi)^{d-1}} \frac{d^n}{dt^n}(\mathcal{R}\chi_1)(e_1, t)$ is smooth and supported in $[-1,1]$.
 
-When $n$ is odd, split $\int_{-\infty}^\infty = \int_{-\infty}^0 + \int_0^\infty$ and integrate by parts $n + 1$ times on each half-line. Because $q(\xi) := \xi^n \phi_1(\xi)$ satisfies $q^{(j)}(0) = 0$ for all $0 \le j \le n - 1$, $q^{(n)}(0) = n!\,\phi_1(0) = n!$, and $q^{(n+1)} \in L^1(\R)$, the boundary terms at $\xi = 0$ vanish through order $n - 1$, the $n$-th boundary term gives a constant multiple of $t^{-(n+1)}$, and the remaining integral is $O(|t|^{-(n+1)})$. Since $\Psi_1$ is continuous and bounded on $\R$, $|\Psi_1(t)| \le C_n (1 + |t|)^{-(n+1)}$ for all $t \in \R$. Substituting into~\eqref{eq:psi-sigma-def} gives
+When $n$ is odd, split $\int_{-\infty}^\infty = \int_{-\infty}^0 + \int_0^\infty$ and integrate by parts $n + 1$ times on each half-line. Because $q(\xi) := \xi^n \phi_1(\xi)$ satisfies $q^{(j)}(0) = 0$ for all $0 \le j \le n - 1$, $q^{(n)}(0) = n!\,\phi_1(0) = n!$, and $q^{(n+1)} \in L^1(\R)$, the boundary terms at $\xi = 0$ vanish through order $n - 1$, the $n$-th boundary terms from $(-\infty, 0)$ and $(0, \infty)$ combine to $-\frac{n!}{2(2\pi)^d}(-1)^{(n-1)/2} t^{-(n+1)}$, and the remaining integral is $O(|t|^{-(n+1)})$. Since $\Psi_1$ is continuous and bounded on $\R$, $|\Psi_1(t)| \le C_n (1 + |t|)^{-(n+1)}$ for all $t \in \R$. Using $(1 + s^2)^{1/2} \le \sqrt{2}\max(1, |s|)$, substituting into~\eqref{eq:psi-sigma-def} gives
 \[
-|\psi_\sigma(u(\omega, s))| \le C_n\,\frac{(1 + s^2)^{(n+1)/2}}{(\sigma + |s|)^{n+1}} \le C_n \max(1, \sigma^{-(n+1)}),
+|\psi_\sigma(u(\omega, s))| \le C_n\,\frac{(1 + s^2)^{(n+1)/2}}{(\sigma + |s|)^{n+1}} \le 2^{(n+1)/2} C_n \max(1, \sigma^{-(n+1)}),
 \]
 so $\psi_\sigma \in L^\infty_{\mathrm{even}}(S^{n-1}) \subset L^1_{\mathrm{even}}(S^{n-1})$.
 
@@ -332,7 +334,7 @@ and there is a constant $C_a > 0$ independent of $\sigma$ such that $\|P_{a_{\ge
 
 (ii) Because $a \in C^\infty(S^{d-1})$, applying $(-\Delta_{S^{d-1}})^N$ and Sobolev embedding on $S^{d-1}$ yields $\|Y_{2m}\|_{C^k(S^{d-1})} \le C_{k,N}(1 + m)^{-N}$ for every $k, N \ge 0$. Since $\Gamma(m + d/2 + 1)/\Gamma(m - 1) \le C_d m^{d/2 + 2}$ grows polynomially in $m$, the series~\eqref{eq:Omega-a-def} converges in $C^\infty(S^{d-1})$. Orthogonality of spherical harmonics gives $\int_{S^{d-1}} \Omega_a = 0$, and because $\Gamma(m + d/2 + 1)/\Gamma(m - 1) > 0$ for every $m \ge 2$, $\Omega_a \equiv 0$ if and only if $Y_{2m} \equiv 0$ for all $m \ge 2$.
 
-To prove~\eqref{eq:Pa-offdiag}, insert a Gaussian damping factor $e^{-\eta|\xi|^2}$ ($\eta > 0$). By dominated convergence (since $\widehat{\chi}_\sigma \in \mathcal{S}(\R^d)$),
+To prove~\eqref{eq:Pa-offdiag}, insert a Gaussian damping factor $e^{-\eta|\xi|^2}$ ($\eta > 0$). By dominated convergence (since $\widehat{\chi}_\sigma \in \mathcal{S}(\R^d)$), $(P_{a_{\ge 4}}\chi_\sigma)(y) = \lim_{\eta \to 0^+} \frac{1}{(2\pi)^d}\int_{\R^d} e^{i\langle y,\xi\rangle} a_{\ge 4}(\hat{\xi})|\xi|^2 e^{-\eta|\xi|^2}\widehat{\chi}_\sigma(\xi)\,d\xi$. At each fixed $\eta > 0$, uniform convergence of $\sum_{m=2}^\infty Y_{2m}$ on $S^{d-1}$ justifies interchanging the sum over $m$ with the $\xi$-integral, and because $\xi \mapsto Y_{2m}(\hat{\xi})|\xi|^2 e^{-\eta|\xi|^2}$ belongs to $L^1(\R^d)$ and its inverse Fourier transform $K_{2m,\eta}$ belongs to $C_0(\R^d) \cap L^1(\R^d)$ (by the decay bound proved below for large $|x|$ and boundedness near $0$), the Fourier multiplication theorem identifies each summand with $(K_{2m,\eta} * \chi_\sigma)(y)$:
 \[
 (P_{a_{\ge 4}}\chi_\sigma)(y) = \lim_{\eta \to 0^+} \sum_{m=2}^\infty (K_{2m,\eta} * \chi_\sigma)(y),
 \]
@@ -408,27 +410,27 @@ Applying Young's convolution inequality $\|f * h\|_{L^2(\R)} \le \|f\|_{L^1(\R)}
 We next establish the geometric, support, Hausdorff, and Lipschitz bounds for the truncated-cone perturbation $\widetilde{K}'_{\alpha,\tau}$ in full detail.
 
 \begin{lemma}[Geometric, support, and Lipschitz bounds for $\widetilde{K}'_{\alpha,\tau}$]\label{lem:geom-bounds}
-Let $K'_0 \in \Ks$ be $C^\infty_+$ with $e_n \in \partial K'_0$, $K'_0 \subset \{x \in \R^n : |x_n| \le 1\}$, and outer unit normal $e_n$ at $e_n$. Let $H(y) := |y| h_D(y/|y|)$ ($y \in \R^d \setminus \{0\}$, $H(0) := 0$) be a $C^\infty$ norm on $\R^d$ with $\frac{1}{2} \le h_D(\theta) \le \frac{3}{2}$ on $S^{d-1}$. For $0 < \tau < \alpha < 1$, define
+Let $K'_0 \in \Ks$ be $C^\infty_+$ with $e_n \in \partial K'_0$, $K'_0 \subset \{x \in \R^n : |x_n| \le 1\}$, and outer unit normal $e_n$ at $e_n$. Let $N_D(y) := |y| h_D(y/|y|)$ ($y \in \R^d \setminus \{0\}$, $N_D(0) := 0$) be a norm on $\R^d$ that is $C^\infty$ on $\R^d \setminus \{0\}$ with $\frac{1}{2} \le h_D(\theta) \le \frac{3}{2}$ on $S^{d-1}$. For $0 < \tau < \alpha < 1$, define
 \[
-\widetilde{K}'_{\alpha,\tau} := K'_0 \cap \bigl\{(x', x_n) \in \R^d \times \R : |x_n| \le 1 - \alpha \max(\tau, H(x'))\bigr\},
+\widetilde{K}'_{\alpha,\tau} := K'_0 \cap \bigl\{(x', x_n) \in \R^d \times \R : |x_n| \le 1 - \alpha \max(\tau, N_D(x'))\bigr\},
 \]
-and set $t_0(y) := \rho_{K'_0}(v(y))/\sqrt{1+|y|^2}$, $t_{\widetilde{K}'}(y) := \rho_{\widetilde{K}'}(v(y))/\sqrt{1+|y|^2}$, $\Delta h(v) := \rho_{\widetilde{K}'}(v)^{n-1} - \rho_{K'_0}(v)^{n-1}$, and $\Delta\widetilde{h}(y) := \Delta h(v(y))/(1+|y|^2)^{(n-1)/2} = t_{\widetilde{K}'}(y)^{n-1} - t_0(y)^{n-1}$ on $\R^d$. Then there exist constants $0 < c_1 < c_2 < \infty$, $\alpha_1 > 0$, $C_0 > 0$, and $C_1 > 0$ depending only on $K'_0$ and $H$ such that for every $\alpha \in (0, \alpha_1)$ and every $\tau \in (0, \frac{1}{8} c_1 \alpha)$:
+and set $t_0(y) := \rho_{K'_0}(v(y))/\sqrt{1+|y|^2}$, $t_{\widetilde{K}'}(y) := \rho_{\widetilde{K}'}(v(y))/\sqrt{1+|y|^2}$, $\Delta h(v) := \rho_{\widetilde{K}'}(v)^{n-1} - \rho_{K'_0}(v)^{n-1}$, and $\Delta\widetilde{h}(y) := \Delta h(v(y))/(1+|y|^2)^{(n-1)/2} = t_{\widetilde{K}'}(y)^{n-1} - t_0(y)^{n-1}$ on $\R^d$. Then there exist constants $0 < c_1 < c_2 < \infty$, $\alpha_1 > 0$, $L_0 > 0$, and $L_1 > 0$ depending only on $K'_0$ and $N_D$ such that for every $\alpha \in (0, \alpha_1)$ and every $\tau \in (0, \frac{1}{8} c_1 \alpha)$:
 \begin{enumerate}[label=\textup{(\roman*)}]
 \item $\widetilde{K}'_{\alpha,\tau} \in \Ks$, and for all $y \in \R^d$,
 \begin{equation}\label{eq:t-tilde-exact}
-t_{\widetilde{K}'}(y) = \min\!\left(t_0(y),\; 1 - \alpha\tau,\; \frac{1}{1 + \alpha H(y)}\right).
+t_{\widetilde{K}'}(y) = \min\!\left(t_0(y),\; 1 - \alpha\tau,\; \frac{1}{1 + \alpha N_D(y)}\right).
 \end{equation}
-\item Setting $D_\alpha := \{y \in \R^d : t_{\widetilde{K}'}(y) < t_0(y)\}$ and $F_\tau := \{y \in \R^d : H(y) \le \tau_{\mathrm{eff}}\}$ with $\tau_{\mathrm{eff}} := \tau/(1 - \alpha\tau)$, one has the inclusions
+\item Setting $D_\alpha := \{y \in \R^d : t_{\widetilde{K}'}(y) < t_0(y)\}$ and $F_\tau := \{y \in \R^d : N_D(y) \le \tau_{\mathrm{eff}}\}$ with $\tau_{\mathrm{eff}} := \tau/(1 - \alpha\tau)$, one has the inclusions
 \begin{equation}\label{eq:D-alpha-sandwich}
 F_\tau \subset B_{c_1\alpha/2}(0) \subset B_{c_1\alpha}(0) \subset D_\alpha \subset B_{c_2\alpha}(0).
 \end{equation}
 In particular, $\Delta h(v) = 0$ outside the spherical cap $\{v(y) : y \in B_{c_2\alpha}(0)\}$ and its antipode.
-\item One has $d_H(\widetilde{K}'_{\alpha,\tau}, K'_0) \le C_0 \alpha^2$, $\|\Delta\widetilde{h}\|_{L^\infty(\R^d)} \le C_1 \alpha^2$, and $\Lip(\Delta\widetilde{h}) \le C_1 \alpha$.
+\item One has $d_H(\widetilde{K}'_{\alpha,\tau}, K'_0) \le L_0 \alpha^2$, $\|\Delta\widetilde{h}\|_{L^\infty(\R^d)} \le L_1 \alpha^2$, and $\Lip(\Delta\widetilde{h}) \le L_1 \alpha$.
 \end{enumerate}
 \end{lemma}
 
 \begin{proof}
-(i) Because $x' \mapsto \alpha \max(\tau, H(x'))$ is convex and even on $\R^d$, the slab-cone set $S_{\alpha,\tau} := \{(x', x_n) : |x_n| + \alpha\max(\tau, H(x')) \le 1\}$ is closed, convex, and origin-symmetric, containing the origin in its interior whenever $\alpha\tau < 1$. Hence $\widetilde{K}'_{\alpha,\tau} = K'_0 \cap S_{\alpha,\tau} \in \Ks$. For any $y \in \R^d$ and $t > 0$, the ray point $x = t(y, 1) = (ty, t)$ lies in $K'_0$ iff $t \le t_0(y)$ (since $|x| = t\sqrt{1+|y|^2}$), and lies in $S_{\alpha,\tau}$ iff $t + \alpha\max(\tau, t H(y)) \le 1$, which is equivalent to $t \le 1 - \alpha\tau$ and $t(1 + \alpha H(y)) \le 1$. Taking the maximum $t > 0$ proves~\eqref{eq:t-tilde-exact}.
+(i) Because $x' \mapsto \alpha \max(\tau, N_D(x'))$ is convex and even on $\R^d$, the slab-cone set $S_{\alpha,\tau} := \{(x', x_n) : |x_n| + \alpha\max(\tau, N_D(x')) \le 1\}$ is closed, convex, and origin-symmetric, containing the origin in its interior whenever $\alpha\tau < 1$. Hence $\widetilde{K}'_{\alpha,\tau} = K'_0 \cap S_{\alpha,\tau} \in \Ks$. For any $y \in \R^d$ and $t > 0$, the ray point $x = t(y, 1) = (ty, t)$ lies in $K'_0$ iff $t \le t_0(y)$ (since $|x| = t\sqrt{1+|y|^2}$), and lies in $S_{\alpha,\tau}$ iff $t + \alpha\max(\tau, t N_D(y)) \le 1$, which is equivalent to $t \le 1 - \alpha\tau$ and $t(1 + \alpha N_D(y)) \le 1$. Taking the maximum $t > 0$ proves~\eqref{eq:t-tilde-exact}.
 
 (ii) Since $K'_0$ is $C^\infty_+$ with $K'_0 \subset \{|x_n| \le 1\}$ and outer normal $e_n$ at $e_n$, near $e_n$ the upper boundary $\partial K'_0$ is the smooth graph $x_n = 1 - \frac{1}{2}\langle Q x', x'\rangle + O(|x'|^3)$ for a symmetric positive definite curvature matrix $Q \in \R^{d\times d}$. Substituting $x' = t_0(y) y$ and $x_n = t_0(y)$ gives $t_0 \in C^\infty$ near $0$ with $t_0(0) = 1$, $\nabla t_0(0) = 0$, and $1 - t_0(y) = \frac{1}{2}\langle Q y, y\rangle + O(|y|^3)$ as $y \to 0$. Thus there exist $r_1 \in (0, 1)$ and $0 < \lambda_1 \le \lambda_2 < \infty$ such that
 \begin{equation}\label{eq:t0-local}
@@ -440,37 +442,37 @@ t_0(y) \le 1 - \kappa_0 \quad (\forall |y| \ge r_1), \qquad \text{and} \qquad t_
 \end{equation}
 We first rule out $D_\alpha$ intersecting $\{|y| \ge r_1\}$ (including the equator $|y| \to \infty$). Choose $\alpha_1 > 0$ small enough that $\alpha_1 < \min\bigl(\frac{\kappa_0}{3 R_{\max}}, \frac{1}{3 R_{\max}}, \frac{2\lambda_1 r_1}{3}, \frac{1}{2}\bigr)$. Then for any $\alpha \in (0, \alpha_1)$ and $\tau < \alpha$:
 \begin{itemize}
-\item On $r_1 \le |y| \le 2 R_{\max}$: $1 - \alpha\tau > 1 - \kappa_0$ and $(1 + \alpha H(y))^{-1} \ge (1 + 3\alpha R_{\max})^{-1} > 1 - \kappa_0 \ge t_0(y)$.
-\item On $|y| > 2 R_{\max}$: $1 - \alpha\tau > 1/2 > R_{\max}/|y| \ge t_0(y)$, and since $\frac{1}{|y|} + \frac{3}{2}\alpha < \frac{1}{2 R_{\max}} + \frac{1}{2 R_{\max}} = \frac{1}{R_{\max}}$, we have $1 + \alpha H(y) \le 1 + \frac{3}{2}\alpha|y| < |y|/R_{\max}$, so $(1 + \alpha H(y))^{-1} > R_{\max}/|y| \ge t_0(y)$.
+\item On $r_1 \le |y| \le 2 R_{\max}$: $1 - \alpha\tau > 1 - \kappa_0$ and $(1 + \alpha N_D(y))^{-1} \ge (1 + 3\alpha R_{\max})^{-1} > 1 - \kappa_0 \ge t_0(y)$.
+\item On $|y| > 2 R_{\max}$: $1 - \alpha\tau > 1/2 > R_{\max}/|y| \ge t_0(y)$, and since $\frac{1}{|y|} + \frac{3}{2}\alpha < \frac{1}{2 R_{\max}} + \frac{1}{2 R_{\max}} = \frac{1}{R_{\max}}$, we have $1 + \alpha N_D(y) \le 1 + \frac{3}{2}\alpha|y| < |y|/R_{\max}$, so $(1 + \alpha N_D(y))^{-1} > R_{\max}/|y| \ge t_0(y)$.
 \end{itemize}
 Thus $t_{\widetilde{K}'}(y) = t_0(y)$ for all $|y| \ge r_1$, i.e.\ $D_\alpha \subset B_{r_1}(0)$ (and the cut never reaches the equator $\{v_n = 0\}$).
 
-Next, on $|y| \le r_1$ (noting $\alpha H(y) \le \frac{3}{2}\alpha r_1 \le 1$ so $\frac{1}{4}\alpha|y| \le \frac{\alpha H(y)}{1+\alpha H(y)} = 1 - (1+\alpha H(y))^{-1} \le \frac{3}{2}\alpha|y|$):
+Next, on $|y| \le r_1$ (noting $\alpha N_D(y) \le \frac{3}{2}\alpha r_1 \le 1$ so $\frac{1}{4}\alpha|y| \le \frac{\alpha N_D(y)}{1+\alpha N_D(y)} = 1 - (1+\alpha N_D(y))^{-1} \le \frac{3}{2}\alpha|y|$):
 \begin{itemize}
-\item Set $c_2 := \frac{3}{2\lambda_1}$ and $c_1 := \frac{1}{4\lambda_2} \le c_2$. If $c_2\alpha < |y| \le r_1$, then $1 - t_0(y) \ge \lambda_1 |y|^2 > \frac{3}{2}\alpha|y| \ge 1 - (1+\alpha H(y))^{-1}$ and $1 - t_0(y) > \lambda_1 c_2^2 \alpha^2 > \alpha\tau$ (shrinking $\alpha_1$ if needed so $\tau < \frac{1}{8}c_1\alpha < \lambda_1 c_2^2 \alpha$), whence $t_{\widetilde{K}'}(y) = t_0(y)$ and $D_\alpha \subset B_{c_2\alpha}(0)$.
-\item For $y \in F_\tau$, $H(y) \le \tau_{\mathrm{eff}} = \tau/(1-\alpha\tau) \le 2\tau$ gives $|y| \le 2 H(y) \le 4\tau < \frac{1}{2} c_1 \alpha$, so $F_\tau \subset B_{c_1\alpha/2}(0)$.
-\item If $|y| < c_1\alpha$, then either $y \in F_\tau$ (where $1 - t_0(y) \le \lambda_2 |y|^2 \le 16\lambda_2 \tau^2 < \alpha\tau$ for $\tau < \frac{1}{8}c_1\alpha = \frac{1}{32\lambda_2}\alpha$, so $1 - \alpha\tau < t_0(y)$) or $y \notin F_\tau$ (where $1 - (1 + \alpha H(y))^{-1} \ge \frac{1}{4}\alpha|y| > \lambda_2 |y|^2 \ge 1 - t_0(y)$, so $(1+\alpha H(y))^{-1} < t_0(y)$). Hence $B_{c_1\alpha}(0) \subset D_\alpha$, establishing~\eqref{eq:D-alpha-sandwich}.
+\item Set $c_2 := \frac{3}{2\lambda_1}$ and $c_1 := \frac{1}{4\lambda_2} \le c_2$. If $c_2\alpha < |y| \le r_1$, then $1 - t_0(y) \ge \lambda_1 |y|^2 > \frac{3}{2}\alpha|y| \ge 1 - (1+\alpha N_D(y))^{-1}$ and $1 - t_0(y) > \lambda_1 c_2^2 \alpha^2 = \frac{9}{4\lambda_1}\alpha^2 > \frac{1}{32\lambda_2}\alpha^2 > \alpha\tau$ (since $\lambda_1 \le \lambda_2$), whence $t_{\widetilde{K}'}(y) = t_0(y)$ and $D_\alpha \subset B_{c_2\alpha}(0)$.
+\item For $y \in F_\tau$, $N_D(y) \le \tau_{\mathrm{eff}} = \tau/(1-\alpha\tau) \le 2\tau$ gives $|y| \le 2 N_D(y) \le 4\tau < \frac{1}{2} c_1 \alpha$, so $F_\tau \subset B_{c_1\alpha/2}(0)$.
+\item If $|y| < c_1\alpha$, then either $y \in F_\tau$ (where $1 - t_0(y) \le \lambda_2 |y|^2 \le 16\lambda_2 \tau^2 < \alpha\tau$ for $\tau < \frac{1}{8}c_1\alpha = \frac{1}{32\lambda_2}\alpha$, so $1 - \alpha\tau < t_0(y)$) or $y \notin F_\tau$ (where $1 - (1 + \alpha N_D(y))^{-1} \ge \frac{1}{4}\alpha|y| > \lambda_2 |y|^2 \ge 1 - t_0(y)$, so $(1+\alpha N_D(y))^{-1} < t_0(y)$). Hence $B_{c_1\alpha}(0) \subset D_\alpha$, establishing~\eqref{eq:D-alpha-sandwich}.
 \end{itemize}
 
 (iii) For every $y \in D_\alpha \subset B_{c_2\alpha}(0)$,~\eqref{eq:t-tilde-exact} and $t_0(y) \le 1$ give
 \[
-0 \le t_0(y) - t_{\widetilde{K}'}(y) \le 1 - \min\!\left(1 - \alpha\tau,\; \frac{1}{1 + \alpha H(y)}\right) \le \max\!\left(\alpha\tau,\; \frac{3}{2}\alpha c_2\alpha\right) \le \frac{3}{2} c_2 \alpha^2.
+0 \le t_0(y) - t_{\widetilde{K}'}(y) \le 1 - \min\!\left(1 - \alpha\tau,\; \frac{1}{1 + \alpha N_D(y)}\right) \le \max\!\left(\alpha\tau,\; \frac{3}{2}\alpha c_2\alpha\right) \le \frac{3}{2} c_2 \alpha^2.
 \]
-Since $\widetilde{K}'_{\alpha,\tau} \subset K'_0$ and $\rho_{K'_0}(v(y)) - \rho_{\widetilde{K}'}(v(y)) = \sqrt{1+|y|^2}(t_0(y) - t_{\widetilde{K}'}(y))$ vanishes outside $D_\alpha \subset B_{c_2\alpha}(0) \subset B_1(0)$, we obtain $d_H(\widetilde{K}'_{\alpha,\tau}, K'_0) \le \frac{3\sqrt{2}}{2} c_2 \alpha^2 =: C_0 \alpha^2$. Since $0 < t_{\widetilde{K}'}(y) \le t_0(y) \le 1$, the mean value theorem yields
+Since $\widetilde{K}'_{\alpha,\tau} \subset K'_0$ and $\rho_{K'_0}(v(y)) - \rho_{\widetilde{K}'}(v(y)) = \sqrt{1+|y|^2}(t_0(y) - t_{\widetilde{K}'}(y))$ vanishes outside $D_\alpha \subset B_{c_2\alpha}(0) \subset B_1(0)$, we obtain $d_H(\widetilde{K}'_{\alpha,\tau}, K'_0) \le \frac{3\sqrt{2}}{2} c_2 \alpha^2 =: L_0 \alpha^2$. Since $0 < t_{\widetilde{K}'}(y) \le t_0(y) \le 1$, the mean value theorem yields
 \[
 |\Delta\widetilde{h}(y)| = t_0(y)^{n-1} - t_{\widetilde{K}'}(y)^{n-1} \le (n - 1)(t_0(y) - t_{\widetilde{K}'}(y)) \le \frac{3}{2}(n - 1) c_2 \alpha^2,
 \]
-proving $\|\Delta\widetilde{h}\|_{L^\infty(\R^d)} \le C_1 \alpha^2$.
+proving $\|\Delta\widetilde{h}\|_{L^\infty(\R^d)} \le L_1 \alpha^2$.
 
-Finally, on the ball $B_{c_2\alpha}(0)$, the three functions in~\eqref{eq:t-tilde-exact} are Lipschitz with constants bounded respectively by $4\lambda_2 c_2 \alpha$ (by~\eqref{eq:t0-local}), $0$, and $\alpha \Lip(H) \le \frac{3}{2}\alpha$ (since $H$ is a norm with $H(y) \le \frac{3}{2}|y|$). Because the pointwise minimum of finitely many Lipschitz functions has Lipschitz constant bounded by the maximum of their Lipschitz constants, $\Lip(t_{\widetilde{K}'}|_{B_{c_2\alpha}(0)}) \le C'\alpha$. Using again that $t_{\widetilde{K}'}, t_0 \in (0, 1]$ and that $\Delta\widetilde{h} = t_{\widetilde{K}'}^{n-1} - t_0^{n-1}$ vanishes identically outside $B_{c_2\alpha}(0)$ (hence continuously across $\partial B_{c_2\alpha}(0)$), we conclude that $\Delta\widetilde{h}$ is globally Lipschitz on $\R^d$ with $\Lip(\Delta\widetilde{h}) \le (n - 1)(C' + 4\lambda_2 c_2)\alpha \le C_1\alpha$.
+Finally, on the ball $B_{c_2\alpha}(0)$, the three functions in~\eqref{eq:t-tilde-exact} are Lipschitz with constants bounded respectively by $4\lambda_2 c_2 \alpha$ (by~\eqref{eq:t0-local}), $0$, and $\alpha \Lip(N_D) \le \frac{3}{2}\alpha$ (since $N_D$ is a norm with $N_D(y) \le \frac{3}{2}|y|$). Because the pointwise minimum of finitely many Lipschitz functions has Lipschitz constant bounded by the maximum of their Lipschitz constants, $\Lip(t_{\widetilde{K}'}|_{B_{c_2\alpha}(0)}) \le C'\alpha$. Using again that $t_{\widetilde{K}'}, t_0 \in (0, 1]$ and that $\Delta\widetilde{h} = t_{\widetilde{K}'}^{n-1} - t_0^{n-1}$ vanishes identically outside $B_{c_2\alpha}(0)$ (hence continuously across $\partial B_{c_2\alpha}(0)$), we conclude that $\Delta\widetilde{h}$ is globally Lipschitz on $\R^d$ with $\Lip(\Delta\widetilde{h}) \le (n - 1)(C' + 4\lambda_2 c_2)\alpha \le L_1\alpha$.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:non-ellipsoid}]
-Let $K_0 \in \Ks$ be $C^\infty_+$ and not an ellipsoid. By Lemma~\ref{lem:jvn}, there exists $v_0 \in S^{n-1}$ such that $\rho_{IK_0}^{-2}$ restricted to $S^{n-1} \cap v_0^\perp$ is not a quadratic form. Applying Lemma~\ref{lem:shear}, we obtain $U \in O(n)$, $S \in \SL(n)$, $\rho_0 > 0$, and the $C^\infty_+$ body $K'_0 := \rho_0^{-1} S U(K_0) \in \Ks$ such that $e_n \in \partial K'_0$, $K'_0 \subset \{|x_n| \le 1\}$, the outer unit normal to $\partial K'_0$ at $e_n$ is $e_n$, and $f_0 := \rho_{IK'_0} \in C^\infty_{\mathrm{even}}(S^{n-1})$ satisfies that $a(\omega) := f_0(\omega)^{-2}$ on $S^{d-1} = S^{n-1} \cap e_n^\perp$ is not a quadratic form. By~\eqref{eq:gln-inv}, proving $I(\widetilde{K}'_{\alpha,\tau}) \notin \Zo$ implies $I(\widetilde{K}_\alpha) \notin \Zo$.
+Let $K_0 \in \Ks$ be $C^\infty_+$ and not an ellipsoid. By Lemma~\ref{lem:jvn}, there exists $v_0 \in S^{n-1}$ such that $\rho_{IK_0}^{-2}$ restricted to $S^{n-1} \cap v_0^\perp$ is not a quadratic form. Applying Lemma~\ref{lem:shear}, we obtain $U_0 \in O(n)$, $S \in \SL(n)$, $\rho_0 > 0$, and the $C^\infty_+$ body $K'_0 := \rho_0^{-1} S U_0(K_0) \in \Ks$ such that $e_n \in \partial K'_0$, $K'_0 \subset \{|x_n| \le 1\}$, the outer unit normal to $\partial K'_0$ at $e_n$ is $e_n$, and $f_0 := \rho_{IK'_0} \in C^\infty_{\mathrm{even}}(S^{n-1})$ satisfies that $a(\omega) := f_0(\omega)^{-2}$ on $S^{d-1} = S^{n-1} \cap e_n^\perp$ is not a quadratic form. By~\eqref{eq:gln-inv}, proving $I(\widetilde{K}'_{\alpha,\tau}) \notin \Zo$ implies $I(\widetilde{K}_\alpha) \notin \Zo$.
 
 \medskip
-\noindent\textbf{Step 1: Choice of anisotropic norm $H$ and parameters.}
-By Lemma~\ref{lem:bochner}(ii), $\Omega_a \in C^\infty_{\mathrm{even}}(S^{d-1})$ is not identically zero and satisfies $\int_{S^{d-1}} \Omega_a = 0$. Set $h_D(\theta) := 1 + \varepsilon\Omega_a(\theta)$ on $S^{d-1}$ and $H(y) := |y| h_D(y/|y|)$ for $y \in \R^d \setminus \{0\}$, $H(0) := 0$. Because $\Omega_a \in C^\infty_{\mathrm{even}}(S^{d-1})$, we fix $\varepsilon > 0$ small enough that $\frac{1}{2} \le h_D(\theta) \le \frac{3}{2}$, $\Hess_{S^{d-1}} h_D + h_D I_{d-1} \succ 0$ everywhere on $S^{d-1}$ (so $H$ is a $C^\infty$ strictly convex norm on $\R^d$), and
+\noindent\textbf{Step 1: Choice of anisotropic norm $N_D$ and parameters.}
+By Lemma~\ref{lem:bochner}(ii), $\Omega_a \in C^\infty_{\mathrm{even}}(S^{d-1})$ is not identically zero and satisfies $\int_{S^{d-1}} \Omega_a = 0$. Set $h_D(\theta) := 1 + \varepsilon\Omega_a(\theta)$ on $S^{d-1}$ and $N_D(y) := |y| h_D(y/|y|)$ for $y \in \R^d \setminus \{0\}$, $N_D(0) := 0$. Because $\Omega_a \in C^\infty_{\mathrm{even}}(S^{d-1})$, we fix $\varepsilon > 0$ small enough that $\frac{1}{2} \le h_D(\theta) \le \frac{3}{2}$, $\Hess_{S^{d-1}} h_D + h_D I_{d-1} \succ 0$ everywhere on $S^{d-1}$ (so $N_D$ is a norm on $\R^d$ that is $C^\infty$ on $\R^d \setminus \{0\}$ with strictly convex unit ball), and
 \begin{equation}\label{eq:Ja-pos}
 J_a(\varepsilon) := \int_{S^{d-1}} \Omega_a(\theta)\,h_D(\theta)^2\,d\theta
 = 2\varepsilon\int_{S^{d-1}} \Omega_a(\theta)^2\,d\theta + \varepsilon^2\int_{S^{d-1}} \Omega_a(\theta)^3\,d\theta > 0.
@@ -479,7 +481,7 @@ Set the scaling parameters
 \begin{equation}\label{eq:param-choice}
 \tau := \alpha^{1 + 1/n}, \qquad \sigma := \gamma \tau,
 \end{equation}
-where $\gamma \in (0, 1/8)$ is a small positive constant depending only on $K'_0$ and $\varepsilon$ to be fixed in Step~4 below. For all sufficiently small $\alpha \in (0, \alpha_0)$ we have $\alpha < \alpha_1$ and $\tau < \frac{1}{8}c_1\alpha$, so Lemma~\ref{lem:geom-bounds} applies; in particular $\widetilde{K}'_{\alpha,\tau} \in \Ks$, $d_H(\widetilde{K}_\alpha, K_0) \le C \alpha^2$, and since $h_D(\theta) \le 3/2$, $\gamma < 1/8$ implies $\overline{B_{2\sigma}(0)} \subset \{H(y) \le \frac{3}{8}\tau\} \subset \operatorname{int}(F_\tau)$.
+where $\gamma \in (0, 1/8)$ is a small positive constant depending only on $(a, \varepsilon)$ to be fixed in Step~4 below. For all sufficiently small $\alpha \in (0, \alpha_0)$ we have $\alpha < \alpha_1$ and $\tau < \frac{1}{8}c_1\alpha$, so Lemma~\ref{lem:geom-bounds} applies; in particular $\widetilde{K}'_{\alpha,\tau} \in \Ks$, $d_H(\widetilde{K}_\alpha, K_0) \le C \alpha^2$, and since $h_D(\theta) \le 3/2$, $\gamma < 1/8$ implies $\overline{B_{2\sigma}(0)} \subset \{N_D(y) \le \frac{3}{8}\tau\} \subset \operatorname{int}(F_\tau)$.
 
 \medskip
 \noindent\textbf{Step 2: Exact decomposition of the dual pairing.}
@@ -531,20 +533,20 @@ where $C_{\alpha,\tau} := (1 - \alpha\tau)^{n-1} - 1$ is constant and $\Phi_0(y)
 = \left|\frac{1}{n-1}\int_{B_\sigma(0)} (P_{a_{\le 2}}\Phi_0)(y)\,\chi_\sigma(y)\,dy\right| \le C = O(1).
 \]
 
-\emph{Nonlocal part $P_{a_{\ge 4}}$.} Write $\Delta\widetilde{h}(y) = U_{\alpha,\tau}(y) + W_{\alpha,\tau}(y)$, where
+\emph{Nonlocal part $P_{a_{\ge 4}}$.} Write $\Delta\widetilde{h}(y) = V_{\alpha,\tau}(y) + W_{\alpha,\tau}(y)$, where
 \[
-U_{\alpha,\tau}(y) := -(n - 1)\,\alpha\bigl(H(y) - \tau_{\mathrm{eff}}\bigr)_+\,\mathbf{1}_{B_{c_1\alpha}(0)}(y), \qquad
-W_{\alpha,\tau}(y) := \Delta\widetilde{h}(y) - U_{\alpha,\tau}(y).
+V_{\alpha,\tau}(y) := -(n - 1)\,\alpha\bigl(N_D(y) - \tau_{\mathrm{eff}}\bigr)_+\,\mathbf{1}_{B_{c_1\alpha}(0)}(y), \qquad
+W_{\alpha,\tau}(y) := \Delta\widetilde{h}(y) - V_{\alpha,\tau}(y).
 \]
 We estimate the contribution of $W_{\alpha,\tau}$ first. Because $\int_{\R^d} P_{a_{\ge 4}}\chi_\sigma = 0$ by Lemma~\ref{lem:bochner}(ii), we may subtract the global constant $C_{\alpha,\tau}$ from $W_{\alpha,\tau}$:
 \begin{itemize}
-\item On $F_\tau$: $U_{\alpha,\tau} = 0$ and $W_{\alpha,\tau}(y) - C_{\alpha,\tau} = \Phi_0(y) = O(|y|^2)$.
-\item On $B_{c_1\alpha}(0) \setminus F_\tau$: by Lemma~\ref{lem:geom-bounds}(i) and~(ii), $t_{\widetilde{K}'}(y) = (1 + \alpha H(y))^{-1}$, so
+\item On $F_\tau$: $V_{\alpha,\tau} = 0$ and $W_{\alpha,\tau}(y) - C_{\alpha,\tau} = \Phi_0(y) = O(|y|^2)$.
+\item On $B_{c_1\alpha}(0) \setminus F_\tau$: by Lemma~\ref{lem:geom-bounds}(i) and~(ii), $t_{\widetilde{K}'}(y) = (1 + \alpha N_D(y))^{-1}$, so
 \[
-W_{\alpha,\tau}(y) - C_{\alpha,\tau} = \left(\frac{1}{(1+\alpha H(y))^{n-1}} - 1 + (n-1)\alpha H(y)\right) - \bigl(C_{\alpha,\tau} + (n-1)\alpha\tau_{\mathrm{eff}}\bigr) + \Phi_0(y).
+W_{\alpha,\tau}(y) - C_{\alpha,\tau} = \left(\frac{1}{(1+\alpha N_D(y))^{n-1}} - 1 + (n-1)\alpha N_D(y)\right) - \bigl(C_{\alpha,\tau} + (n-1)\alpha\tau_{\mathrm{eff}}\bigr) + \Phi_0(y).
 \]
-The first parentheses are $O(\alpha^2 H(y)^2) = O(\alpha^2 |y|^2)$, the second are $O(\alpha^2\tau^2) = O(\alpha^2 |y|^2)$ (as $H(y) \ge \tau_{\mathrm{eff}} \ge \tau$ on this set), and $\Phi_0(y) = O(|y|^2)$. Hence $|W_{\alpha,\tau}(y) - C_{\alpha,\tau}| \le C |y|^2$ on all of $B_{c_1\alpha}(0)$.
-\item Outside $B_{c_1\alpha}(0)$: $|\Delta\widetilde{h}(y)| \le C_1\alpha^2$ by Lemma~\ref{lem:geom-bounds}(iii) and $|C_{\alpha,\tau}| \le C\alpha\tau \le C\alpha^2$, so $|W_{\alpha,\tau}(y) - C_{\alpha,\tau}| \le C\alpha^2$.
+The first parentheses are $O(\alpha^2 N_D(y)^2) = O(\alpha^2 |y|^2)$, the second are $O(\alpha^2\tau^2) = O(\alpha^2 |y|^2)$ (as $N_D(y) \ge \tau_{\mathrm{eff}} \ge \tau$ on this set), and $\Phi_0(y) = O(|y|^2)$. Hence $|W_{\alpha,\tau}(y) - C_{\alpha,\tau}| \le C |y|^2$ on all of $B_{c_1\alpha}(0)$.
+\item Outside $B_{c_1\alpha}(0)$: $|\Delta\widetilde{h}(y)| \le L_1\alpha^2$ by Lemma~\ref{lem:geom-bounds}(iii) and $|C_{\alpha,\tau}| \le C\alpha\tau \le C\alpha^2$, so $|W_{\alpha,\tau}(y) - C_{\alpha,\tau}| \le C\alpha^2$.
 \end{itemize}
 Splitting $\R^d$ into $|y| \le 2\sigma$, $2\sigma < |y| \le c_1\alpha$, and $|y| > c_1\alpha$, and applying Lemma~\ref{lem:bochner}(ii) ($\|P_{a_{\ge 4}}\chi_\sigma\|_\infty \le C_a \sigma^{-(d+2)}$ on $|y| \le 2\sigma$ and $|(P_{a_{\ge 4}}\chi_\sigma)(y)| \le C'_a |y|^{-(d+2)}$ on $|y| > 2\sigma$), we obtain
 \begin{align*}
@@ -553,7 +555,7 @@ Splitting $\R^d$ into $|y| \le 2\sigma$, $2\sigma < |y| \le c_1\alpha$, and $|y|
 &\qquad = O\bigl(1 + \log(c_1\alpha / (2\sigma))\bigr) = O\bigl(\log(1/\alpha)\bigr).
 \end{align*}
 
-We now evaluate the main term $\frac{1}{n-1}\int_{\R^d} U_{\alpha,\tau}(y)\,(P_{a_{\ge 4}}\chi_\sigma)(y)\,dy$. On the support of $U_{\alpha,\tau}$ we have $H(y) \ge \tau_{\mathrm{eff}} \ge \tau$, hence $|y| \ge \frac{2}{3}\tau$ and $|z| \le \sigma = \gamma\tau \le \frac{3}{2}\gamma |y|$ for all $z \in B_\sigma(0)$. Because $y \mapsto \Omega_a(y/|y|)/|y|^{d+2}$ is smooth and homogeneous of degree $-(d+2)$ on $\R^d \setminus \{0\}$, the mean value theorem applied to~\eqref{eq:Pa-offdiag} yields a constant $M_a > 0$ (depending only on $a$) such that for all $y$ with $H(y) \ge \tau_{\mathrm{eff}}$,
+We now evaluate the main term $\frac{1}{n-1}\int_{\R^d} V_{\alpha,\tau}(y)\,(P_{a_{\ge 4}}\chi_\sigma)(y)\,dy$. On the support of $V_{\alpha,\tau}$ we have $N_D(y) \ge \tau_{\mathrm{eff}} \ge \tau$, hence $|y| \ge \frac{2}{3}\tau$ and $|z| \le \sigma = \gamma\tau \le \frac{3}{2}\gamma |y|$ for all $z \in B_\sigma(0)$. Because $y \mapsto \Omega_a(y/|y|)/|y|^{d+2}$ is smooth and homogeneous of degree $-(d+2)$ on $\R^d \setminus \{0\}$, the mean value theorem applied to~\eqref{eq:Pa-offdiag} yields a constant $M_a > 0$ (depending only on $a$) such that for all $y$ with $N_D(y) \ge \tau_{\mathrm{eff}}$,
 \[
 \left|(P_{a_{\ge 4}}\chi_\sigma)(y) - \frac{\Omega_a(\hat{y})}{|y|^{d+2}}\right| \le M_a\,\frac{\sigma}{|y|^{d+3}} \le \frac{3}{2} M_a\,\gamma\,\frac{1}{|y|^{d+2}}.
 \]
@@ -562,11 +564,11 @@ Integrating in polar coordinates $y = r\theta$ over $\tau_{\mathrm{eff}}/h_D(\th
 \int_{\tau_{\mathrm{eff}}/h_D(\theta)}^{c_1\alpha} \frac{r h_D(\theta) - \tau_{\mathrm{eff}}}{r^3}\,dr
 = \frac{h_D(\theta)^2}{2\tau_{\mathrm{eff}}} - \frac{h_D(\theta)}{c_1\alpha} + \frac{\tau_{\mathrm{eff}}}{2 c_1^2 \alpha^2},
 \end{equation}
-together with $\int_{S^{d-1}} \Omega_a(\theta)\,d\theta = 0$, gives
+together with $\int_{S^{d-1}} \Omega_a(\theta)\,d\theta = 0$ (which eliminates the third term and reduces the second term to $+\frac{\varepsilon}{c_1}\int_{S^{d-1}} \Omega_a(\theta)^2\,d\theta = O(1)$), gives
 \begin{align*}
-\frac{1}{n-1}\int_{\R^d} U_{\alpha,\tau}(y)\,\frac{\Omega_a(\hat{y})}{|y|^{d+2}}\,dy
+\frac{1}{n-1}\int_{\R^d} V_{\alpha,\tau}(y)\,\frac{\Omega_a(\hat{y})}{|y|^{d+2}}\,dy
 &= -\alpha \int_{S^{d-1}} \Omega_a(\theta)\left(\frac{h_D(\theta)^2}{2\tau_{\mathrm{eff}}} - \frac{h_D(\theta)}{c_1\alpha} + \frac{\tau_{\mathrm{eff}}}{2c_1^2\alpha^2}\right)d\theta \\
-&= -\frac{\alpha}{2\tau_{\mathrm{eff}}}\,J_a(\varepsilon) + O(1),
+&= -\frac{\alpha}{2\tau_{\mathrm{eff}}}\,J_a(\varepsilon) + \frac{\varepsilon}{c_1}\int_{S^{d-1}} \Omega_a(\theta)^2\,d\theta,
 \end{align*}
 while the convolution approximation error is bounded in absolute value by
 \[
@@ -580,7 +582,7 @@ T_{1,\mathrm{main}} \le -\frac{J_a(\varepsilon)}{4}\,\alpha^{-1/n} + C\log(1/\al
 
 \medskip
 \noindent\textbf{Step 5: Vanishing of the linear inclination remainder $T_{1,\mathrm{rem}}$ and nonlinear remainder $T_2$.}
-By Lemma~\ref{lem:geom-bounds}(ii) and~(iii), $\Delta\widetilde{h}$ is supported in $B_{c_2\alpha}(0) \subset \R^d$ with $\|\Delta\widetilde{h}\|_{L^\infty} \le C_1\alpha^2$ and $\Lip(\Delta\widetilde{h}) \le C_1\alpha$. Hence:
+By Lemma~\ref{lem:geom-bounds}(ii) and~(iii), $\Delta\widetilde{h}$ is supported in $B_{c_2\alpha}(0) \subset \R^d$ with $\|\Delta\widetilde{h}\|_{L^\infty} \le L_1\alpha^2$ and $\Lip(\Delta\widetilde{h}) \le L_1\alpha$. Hence:
 \begin{enumerate}[label=\textup{(\alph*)}]
 \item $\|\nabla\Delta\widetilde{h}\|_{L^2(\R^d)} \le C\alpha \cdot \alpha^{d/2} = C\alpha^{(n+1)/2}$, so by Lemma~\ref{lem:sobolev}(ii),
 \[
@@ -706,7 +708,7 @@ As in Step~2 of Theorem~\ref{thm:non-ellipsoid}, split $\mathcal{I}(I(B_{2,\delt
 T_0 = \int_{S^{n-1}} \mu_0(v)\,(\Cos\psi_\sigma)(v)\,dv = \frac{1}{\omega_{n-1}^2}\int_{\R^d} \frac{\chi_\sigma(y)}{(1 + |y|^2)^{(n+1)/2}}\,dy
 = \frac{1}{\omega_{n-1}^2} + O(\delta).
 \]
-\item \emph{Linear term $T_1$.} Because $f_0 \equiv \omega_{n-1}$ is constant, we use the exact spherical intertwining $(\Delta_{S^{n-1}} + n - 1)\Cos = 2 R$ (on even spherical harmonics $Y_{2k}$, $\Delta_{S^{n-1}} Y_{2k} = -2k(2k+n-2)Y_{2k}$ and $(\Delta_{S^{n-1}} + n - 1)Y_{2k} = -(2k-1)(2k+n-1)Y_{2k}$, while the Funk and Hecke ratios $\lambda_{2k+2}(\Cos)/\lambda_{2k}(\Cos) = -(2k-1)/(2k+n+1)$ and $\lambda_{2k+2}(R)/\lambda_{2k}(R) = -(2k+1)/(2k+n-1)$ satisfy $-(2k-1)(2k+n-1)\lambda_{2k}(\Cos) = 2\lambda_{2k}(R)$ for all $k \ge 0$; see~\cite{Rubin2015}). Hence
+\item \emph{Linear term $T_1$.} Because $f_0 \equiv \omega_{n-1}$ is constant, we use the spherical harmonic multiplier identity $(\Delta_{S^{n-1}} + n - 1)\Cos = 2 R$ on $L^2_{\mathrm{even}}(S^{n-1})$ (on even spherical harmonics $Y_{2k}$, $\Delta_{S^{n-1}} Y_{2k} = -2k(2k+n-2)Y_{2k}$ and $(\Delta_{S^{n-1}} + n - 1)Y_{2k} = -(2k-1)(2k+n-1)Y_{2k}$, while the Funk-Hecke ratios $\lambda_{2k+2}(\Cos)/\lambda_{2k}(\Cos) = -(2k-1)/(2k+n+1)$ and $\lambda_{2k+2}(R)/\lambda_{2k}(R) = -(2k+1)/(2k+n-1)$ satisfy $-(2k-1)(2k+n-1)\lambda_{2k}(\Cos) = 2\lambda_{2k}(R)$ for all $k \ge 0$; see~\cite{Rubin2015}). Because $\psi_\sigma \in L^\infty_{\mathrm{even}}(S^{n-1}) \subset L^2_{\mathrm{even}}(S^{n-1})$ and $\Cos\psi_\sigma \in C^\infty_{\mathrm{even}}(S^{n-1})$ (by~\eqref{eq:C-psi-exact} and $\chi_\sigma \in C_c^\infty(\R^d)$), the spherical harmonic identity holds in $L^2(S^{n-1})$, giving $R\psi_\sigma = \frac{1}{2}(\Delta_{S^{n-1}} + n - 1)(\Cos\psi_\sigma)$. By self-adjointness of $R$ on $L^2(S^{n-1})$,
 \begin{align*}
 T_1 &= -\frac{1}{(n-1)\omega_{n-1}^2}\int_{S^{n-1}} R(\Delta h)(u)\,\psi_\sigma(u)\,du \\
 &= -\frac{1}{2(n-1)\omega_{n-1}^2}\int_{S^{n-1}} \Delta h(v)\,(\Delta_{S^{n-1}} + n - 1)(\Cos\psi_\sigma)(v)\,dv.
@@ -799,7 +801,7 @@ Part~(i) is Proposition~\ref{prop:open}(i). For Part~(ii), let $n \ge 3$. By Pro
 \item If $K_0$ is an ellipsoid ($K_0 = A B_2^n$ with $A \in \GL(n)$), then by Theorem~\ref{thm:explicit}(i), for sufficiently small $\delta \in (0, \delta_0(n))$ the flat-cap ellipsoid $E_\delta := A B_{2,\delta}^n \in \Ks$ satisfies $d_H(E_\delta, K_0) < \eta/2$ and $I(E_\delta) \notin \Zo$. Hence $E_\delta \in \Un$ and $d_H(E_\delta, K) < \eta$.
 \item If $K_0$ is not an ellipsoid, then by Theorem~\ref{thm:non-ellipsoid}, for sufficiently small $\alpha > 0$ the perturbed body $\widetilde{K}_\alpha \in \Ks$ satisfies $d_H(\widetilde{K}_\alpha, K_0) < \eta/2$ and $I(\widetilde{K}_\alpha) \notin \Zo$. Hence $\widetilde{K}_\alpha \in \Un$ and $d_H(\widetilde{K}_\alpha, K) < \eta$.
 \end{itemize}
-Therefore $\Un$ is open and dense in the complete metric space $(\Ks, d_H)$, and hence comeager in the Baire category sense.
+Therefore $\Un$ is open and dense in the locally compact Baire space $(\Ks, d_H)$, and hence comeager in the Baire category sense.
 \end{proof}
 
 \subsection{Scope of supplementary computational and formal checks}
